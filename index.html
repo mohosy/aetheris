@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aetheris | Graph Route Simulator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header>
+        <h1>Aetheris</h1>
+        <p>Interactive graph routing with Dijkstra pathfinding and packet animation.</p>
+      </header>
+
+      <section class="controls">
+        <label>
+          Nodes
+          <input id="nodeCount" type="range" min="12" max="42" value="24" />
+          <span id="nodeCountLabel">24</span>
+        </label>
+
+        <label>
+          Source
+          <select id="source"></select>
+        </label>
+
+        <label>
+          Target
+          <select id="target"></select>
+        </label>
+
+        <button id="regen">Regenerate Graph</button>
+        <button id="route">Find Best Route</button>
+        <button id="packets">Send Packets</button>
+      </section>
+
+      <section class="legend">
+        <div><span class="swatch edge"></span> Edge</div>
+        <div><span class="swatch route"></span> Best route</div>
+        <div><span class="swatch packet"></span> Packets</div>
+      </section>
+
+      <canvas id="graph" width="1100" height="620" aria-label="Graph canvas"></canvas>
+      <p id="status">Generate a graph and find a route.</p>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
